@@ -12,8 +12,8 @@
 class AurenMacos < Formula
   desc "Voice assistant: say what you want, and it uses your Mac"
   homepage "https://github.com/kvm404/Auren"
-  url "https://github.com/kvm404/Auren/archive/refs/tags/v0.1.11.tar.gz"
-  sha256 "dffe1394e376c5abe4a5cbeab10d735bc4bac9ddd5b4c4e5b2215a65d7ca2f01"
+  url "https://github.com/kvm404/Auren/archive/refs/tags/v0.1.12.tar.gz"
+  sha256 "47b8730d1f7ad0a0c89cc451a33aff1984a2d4f468cf5ff007f2729d95d8c78c"
   license "MIT"
 
   depends_on arch: :arm64
